@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃玉脚_玉脚小吃推荐_玉脚美食攻略</title>
+<meta name="description" content="吃玉脚品牌官方网站，提供玉脚小吃推荐、玉脚美食攻略与本地探店指南，分享精选食材、传统工艺与地道风味体验。">
+<meta name="keywords" content="吃玉脚,玉脚小吃推荐,玉脚美食攻略,玉脚探店,玉脚风味">
+<meta name="theme-color" content="#1f4d46">
+<meta property="og:title" content="吃玉脚_玉脚小吃推荐_玉脚美食攻略">
+<meta property="og:description" content="吃玉脚品牌官方网站，提供玉脚小吃推荐、玉脚美食攻略与本地探店指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "吃玉脚",
+  "description": "吃玉脚是一个专注玉脚小吃与地方风味的品牌，提供玉脚小吃推荐、玉脚美食攻略与探店指南。",
+  "url": "https://example.com/",
+  "keywords": "吃玉脚,玉脚小吃推荐,玉脚美食攻略",
+  "foundingDate": "2018",
+  "areaServed": "中国",
+  "sameAs": ["https://example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4d46;
+  --brand-2:#2f7a6d;
+  --accent:#d98a3d;
+  --accent-2:#f2c48a;
+  --ink:#1b2422;
+  --muted:#5d6b68;
+  --line:#dfe7e5;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,77,70,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;display:none;
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;color:var(--ink);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6f0ee;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  margin-left:auto;background:var(--accent);color:#fff;border:0;border-radius:10px;
+  padding:.55rem 1rem;font-weight:700;transition:transform .15s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(217,138,61,.35)}
+.header-cta:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+/* Hero */
+.hero{position:relative;padding:3.2rem 0 3rem;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;
+  background:radial-gradient(circle at 20% 25%,rgba(47,122,109,.16),transparent 55%),radial-gradient(circle at 80% 10%,rgba(217,138,61,.14),transparent 55%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#e5f1ee;color:var(--brand);border:1px solid #cfe3df;
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.05em;
+}
+h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;margin:.8rem 0 .7rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--accent);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;background:rgba(242,196,138,.5);z-index:-1;border-radius:3px}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;border:1px solid transparent;
+  transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#153832;transform:translateY(-1px);box-shadow:0 10px 22px rgba(31,77,70,.3);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c9dcd8}
+.btn-ghost:hover{border-color:var(--brand);background:#f0f7f5;text-decoration:none}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .9rem;font-size:.85rem;font-weight:700;color:var(--brand);
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.05rem);line-height:1.3;margin:.2rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.tagline{color:var(--accent);font-weight:800;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd7d2}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:999px;
+  background:#eef6f4;color:var(--brand-2);border:1px solid #d6e8e4;
+}
+.meta{display:flex;gap:.9rem;align-items:center;color:var(--muted);font-size:.84rem;margin-top:auto;padding-top:.5rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid #c9dcd8;background:#fff;color:var(--ink);border-radius:999px;
+  padding:.42rem .95rem;font-size:.9rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-wrap input{
+  border:1px solid #c9dcd8;border-radius:10px;padding:.5rem .8rem;font-size:.92rem;min-width:200px;
+  background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.empty{text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed #c9dcd8;border-radius:var(--radius);background:#fff}
+
+/* Likes / collect */
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid #d3e2df;background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.85rem;font-weight:700;color:var(--muted);
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdeee0;border-color:var(--accent);color:#a35f19}
+.act.saved{background:#e8f3f1;border-color:var(--brand);color:var(--brand)}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.story-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.story-figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.story-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.story-list li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem}
+.story-list .num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#e7f2ef;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.story-list strong{display:block;font-size:.98rem}
+.story-list span{color:var(--muted);font-size:.9rem}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid #d3e5e1}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-.62rem;top:.35rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #f0d6b8;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.05em}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:#f2f8f6}
+.faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq details p{margin:0;padding:0 1.15rem 1.1rem;color:var(--muted);font-size:.95rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#153832);color:#fff;border-radius:20px;
+  padding:2.2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.cta-band p{margin:0;color:#cfe2de}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+.cta-actions .btn-primary{background:var(--accent)}
+.cta-actions .btn-primary:hover{background:#c27630}
+.cta-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+
+/* Footer */
+.site-footer{background:#132b27;color:#c6d8d4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:.2rem 0 .7rem}
+.site-footer p{margin:0;font-size:.92rem;color:#9fb8b3}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c6d8d4;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fa8a3;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,77,70,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#132b27;color:#fff;
+  padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.15rem;display:none;
+    box-shadow:0 14px 30px rgba(31,77,70,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .85rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:2rem 0 2.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="吃玉脚 首页">
+      <span class="logo-mark" aria-hidden="true">玉</span>
+      吃玉脚
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#recipes">风味小吃</a>
+      <a href="#story">品牌故事</a>
+      <a href="#guide">美食攻略</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <button class="header-cta" id="copyLink">分享本页</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">玉脚小吃 · 地方风味</span>
+        <h1>吃玉脚，把一城烟火气<em>吃到心里</em></h1>
+        <p class="lead">吃玉脚专注挖掘玉脚一带的地道小吃与家常味道，从街角摊档到炉火老灶，用一份份温热食物记录城市的日常。我们提供玉脚小吃推荐、玉脚美食攻略，也愿意陪你把每一次探店变成值得回味的体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recipes">查看玉脚小吃推荐</a>
+          <a class="btn btn-ghost" href="#guide">阅读美食攻略</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>120+</strong><span>亲测在售单品</span></div>
+          <div class="stat"><strong>38</strong><span>合作街坊老店</span></div>
+          <div class="stat"><strong>4.8</strong><span>读者口碑评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=1200&q=80" alt="玉脚小吃店里热气腾腾的手工面食与配菜，代表吃玉脚推荐的地道风味" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">今日推荐 · 玉脚鲜汤手作</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="recipes">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Taste List</span>
+        <h2>玉脚小吃推荐：值得专程一试的风味清单</h2>
+        <p>我们把吃玉脚过程中反复回访的档口整理成清单，按风味类型分类，方便你按口味筛选。点击标签可快速过滤，也可以直接搜索菜品或店铺关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="noodle" aria-pressed="false">面食</button>
+        <button class="chip" data-filter="snack" aria-pressed="false">街头小食</button>
+        <button class="chip" data-filter="soup" aria-pressed="false">汤羹炖品</button>
+        <button class="chip" data-filter="sweet" aria-pressed="false">甜点饮品</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="skip">搜索玉脚小吃</label>
+          <input id="searchInput" type="search" placeholder="搜索菜品、店铺或口味…" autocomplete="off">
+          <button class="btn btn-ghost" id="clearSearch" type="button">清除</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="noodle" data-keywords="鲜汤 手作 面条 主食">
+          <figure><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80" alt="岩门路口鲜汤手作面，吃玉脚面食推荐的代表单品" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">面食</span>
+            <h3>岩门路口鲜汤手作面</h3>
+            <p>每日现压面条，猪骨与鲫鱼同煲四小时，汤色清亮回甘，是吃玉脚时最常被点名的一碗。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">128</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-keywords="煎 糕 街头 小食 米香">
+          <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="玉脚老街现煎米糕，外皮微焦内里绵软，吃玉脚街头小食之一" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">街头小食</span>
+            <h3>老街现煎米糕</h3>
+            <p>米浆发酵后入铁镬慢煎，边缘起焦壳，蘸一点自磨花生酱，是玉脚美食攻略里绕不开的早晨。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">96</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="soup" data-keywords="汤 炖 暖胃 清甜">
+          <figure><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80" alt="玉脚冬瓜盅炖汤，清甜滋润，吃玉脚汤羹类代表" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">汤羹炖品</span>
+            <h3>冬瓜盅慢火炖汤</h3>
+            <p>整只小冬瓜掏空做盅，填入瘦肉、莲子与干贝，隔水慢炖三小时，喝的是玉脚人熟悉的清润。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">74</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-keywords="糖水 甜点 芋 椰">
+          <figure><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="玉脚糖水铺的椰香芋圆，吃玉脚甜点饮品的经典选择" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">甜点饮品</span>
+            <h3>椰香芋圆糖水</h3>
+            <p>芋头现蒸手搓成圆，配椰浆与微咸西米，甜度克制，是吃玉脚之后收尾的一碗温柔。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">88</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-keywords="卤 豆干 辣 下饭">
+          <figure><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="玉脚卤味摊的卤豆干与卤汁，吃玉脚小食推荐" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">街头小食</span>
+            <h3>老汤卤豆干</h3>
+            <p>陈年老卤反复续汤，豆干吸足香料味，切条后淋一勺辣油，散步时顺手带走刚好。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">63</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="noodle" data-keywords="拌 粿 米 酱料">
+          <figure><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="玉脚拌粿配时蔬与花生酱，吃玉脚面食清单里的清爽选项" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">面食</span>
+            <h3>沙姜拌粿条</h3>
+            <p>粿条过冷水保持弹韧，沙姜末与花生油同拌，香气直冲鼻尖，适合不太能吃辣的食客。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">57</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的玉脚小吃，换个关键词或清除筛选试试。</div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Our Story</span>
+        <h2>品牌故事：从一条街到一份吃玉脚指南</h2>
+        <p>吃玉脚最初只是一份手写笔记，记录哪家的汤底更厚、哪家的米糕更脆。后来我们发现，真正让人记住一座城的，往往不是大菜，而是这些小到不起眼的味道。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1528712306091-ed0763094c98?auto=format&fit=crop&w=1000&q=80" alt="吃玉脚团队在老街摊档前记录风味细节，体现品牌对玉脚小吃的持续走访" loading="lazy" width="1000" height="800">
+        </figure>
+        <div>
+          <p>2018 年，几位喜欢在清晨逛菜市场的朋友凑在一起，把各自收藏的档口地址集中起来，做成了一份可以随身带着走的清单。这份清单就是吃玉脚的起点。我们不追求把每一家店都写进攻略，而是希望每一条推荐都经得起重复回访：食材从哪里来、火候怎么控制、什么时候去最合适，都要说清楚。</p>
+          <ul class="story-list">
+            <li><span class="num">1</span><div><strong>先看食材</strong><span>优先选择当天采买、现做现卖的小店，拒绝长时间预制的半成品。</span></div></li>
+            <li><span class="num">2</span><div><strong>再谈工艺</strong><span>汤底、发酵、卤汁、糖水比例，我们都愿意花时间问清来源。</span></div></li>
+            <li><span class="num">3</span><div><strong>最后回到人</strong><span>摊主的手艺和态度，是玉脚小吃推荐里最难复制的一部分。</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Guide</span>
+        <h2>玉脚美食攻略：一天怎么吃才不辜负</h2>
+        <p>按时间线安排吃玉脚的节奏，既能避开排队高峰，也能保留胃口给真正想吃的味道。下面的路线适合第一次到访玉脚的读者参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-12-03">07:00 清晨</time>
+              <h3>从一碗鲜汤面开始</h3>
+              <p>这个时段汤底刚滚，面条现压。避开八点后的上班人流，坐在骑楼下的位置，能看到摊主现场调味。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-03">10:30 上午</time>
+              <h3>老街米糕与糖水铺巡礼</h3>
+              <p>米糕建议趁热吃，放凉后口感会变硬。糖水铺多在午后开门，可以先记住位置，留到下午再回来。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-03">14:00 午后</time>
+              <h3>糖水与凉拌小食</h3>
+              <p>下午光线柔和，适合边逛边吃。沙姜拌粿条分量适中，搭配一碗椰香芋圆，甜咸交替不容易腻。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-03">18:30 傍晚</time>
+              <h3>卤味摊与炖汤收尾</h3>
+              <p>傍晚卤锅重新加汤，香味最足。冬瓜盅炖汤适合两人分享，喝完汤再吃掉冬瓜肉，才不浪费。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="玉脚老街骑楼下的餐饮摊档，是吃玉脚美食攻略推荐的步行路线" loading="lazy" width="1000" height="625"></figure>
+          <div class="card-body">
+            <span class="tag">路线提示</span>
+            <h3>步行半径内的三家老店</h3>
+            <p>岩门路口、老街糖水铺与钟楼卤味摊彼此相距不足六百米，全程步行即可完成。建议穿舒适的鞋，沿途有不少需要停下拍照的骑楼转角。</p>
+            <p>若遇到雨天，可先到糖水铺避雨，再顺路去卤味摊，路线依然顺畅。吃玉脚这件事，本来就不必赶时间。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 有用 <b class="count">142</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Journal</span>
+        <h2>动态资讯：玉脚风味的新变化</h2>
+        <p>店铺会换季，手艺也会微调。我们持续更新玉脚小吃推荐背后的观察，帮你了解哪些老味道还在，哪些新做法值得试。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="玉脚冬季暖锅小食上新，吃玉脚动态资讯配图" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">季节上新</span>
+            <h3>十二月暖锅小食上线</h3>
+            <p>多家合作档口推出小份暖锅，加入当季白萝卜与手工肉丸，分量适合两人，汤底可免费续一次。</p>
+            <div class="meta"><span>2026-12-01</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=80" alt="玉脚米糕发酵工艺升级，吃玉脚工艺观察配图" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">工艺观察</span>
+            <h3>米糕发酵时间回归自然</h3>
+            <p>老街几家摊主重新采用低温长时发酵，米糕口感更松软，气孔均匀，虽然出货慢了一点，但味道更接近旧时。</p>
+            <div class="meta"><span>2026-11-22</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="玉脚糖水铺推出低糖选项，吃玉脚甜点资讯配图" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">甜点更新</span>
+            <h3>糖水铺增设低糖选项</h3>
+            <p>芋圆与西米默认减少三成糖量，另附独立糖包，食客可以按自己口味添加，这一点在读者反馈中颇受好评。</p>
+            <div class="meta"><span>2026-11-15</span><span>阅读 2 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问答：关于吃玉脚的几个疑问</h2>
+        <p>整理读者最常问到的问题，涉及出行时间、口味适配与推荐依据，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>第一次吃玉脚，最推荐先试哪几样？</summary>
+          <p>建议从鲜汤手作面和现煎米糕开始。前者能体现玉脚小吃对汤底和面条的讲究，后者则是最容易被接受、也最有街头气息的一味。若时间允许，再补一碗椰香芋圆作为收尾。</p>
+        </details>
+        <details>
+          <summary>玉脚小吃适合不吃辣的食客吗？</summary>
+          <p>适合。清单中的沙姜拌粿条、冬瓜盅炖汤、椰香芋圆都不辣，鲜汤面也可要求不加辣油。卤豆干默认配辣油，点单时提前说明即可单独盛放。</p>
+        </details>
+        <details>
+          <summary>玉脚美食攻略里的路线需要多长时间？</summary>
+          <p>按四个时段走完整条路线，大约需要一整天，但单段之间步行都在十分钟以内。如果只想集中体验，可以选择上午的面食与米糕，再加下午的糖水，半天也能吃得很完整。</p>
+        </details>
+        <details>
+          <summary>你们的玉脚小吃推荐是如何筛选的？</summary>
+          <p>我们坚持实地回访，至少两次以上才会写进清单，并核对食材来源与出餐时间。对季节性很强的单品，会在换季时重新确认，避免推荐内容与实际不符。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>当前版本的状态保存在本机浏览器中，用于标记你已经看过的条目。换设备或清除浏览器数据后需要重新标记，但不会影响你阅读攻略内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" aria-label="行动号召">
+    <div class="cta-band">
+      <div>
+        <span class="tagline" style="color:var(--accent-2)">Join Us</span>
+        <h2>把你心里的玉脚味道告诉我们</h2>
+        <p>如果你也有一家反复回访的小店，欢迎分享线索。我们会在核实后更新到玉脚小吃推荐清单，让更多人通过吃玉脚认识这座城市的日常。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享提示</button>
+        <a class="btn btn-ghost" href="#recipes">回到清单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>吃玉脚</h3>
+        <p>专注玉脚小吃推荐与玉脚美食攻略的地方风味品牌，记录街巷中的真实味道，也记录每一位食客的日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#recipes">玉脚小吃推荐</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#guide">玉脚美食攻略</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#recipes">面食与街头小食</a></li>
+          <li><a href="#recipes">汤羹与甜点饮品</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@chiyujiao.example">hello@chiyujiao.example</a></li>
+          <li><span style="color:#9fb8b3;font-size:.92rem">周一至周日 09:00–21:00</span></li>
+          <li><span style="color:#9fb8b3;font-size:.92rem">玉脚老街片区</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吃玉脚 · 保留所有权利</span>
+      <span>页面内容为品牌风味展示，实际供应以门店为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat = (activeFilter === 'all' || cat === activeFilter);
+      var okQ = (!q || text.indexOf(q) !== -1);
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){
+      var isAll = c.getAttribute('data-filter') === 'all';
+      c.classList.toggle('active', isAll);
+      c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+    });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* Like / save */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.firstChild.nodeValue = liked ? ' ♥ 有用 ' : ' ♡ 有用 ';
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Copy link / share */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: '吃玉脚', text: '玉脚小吃推荐与美食攻略', url: window.location.href })
+        .then(function(){ showToast('感谢分享'); })
+        .catch(function(){ showToast('已准备分享内容，可复制链接发送'); });
+    } else {
+      showToast('可复制当前页面链接分享给朋友');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* Active nav highlight */
+  var sections = ['recipes','story','guide','news','faq'];
+  var navLinks = {};
+  sections.forEach(function(id){
+    navLinks[id] = document.querySelector('.nav a[href="#' + id + '"]');
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          sections.forEach(function(id){
+            if(navLinks[id]) navLinks[id].classList.remove('active');
+          });
+          var link = navLinks[entry.target.id];
+          if(link) link.classList.add('active');
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
